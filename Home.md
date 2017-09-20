@@ -1,12 +1,12 @@
 Welcome to the cms_pico wiki!
 
-The app **cms_pico** integrate [Pico](https://picocms.org/) in your Nextcloud. This will allow your users to create and manage their own websites with address like: https://cloud.example.com/sites/my_site/. The source of the website will be stored in the users' files and the **Markdown** will be formatted by **Pico** to generate the pages.
+The app **cms_pico** integrates [Pico](https://picocms.org/) in your Nextcloud. Pico allows your users to create and manage their own websites, accessible via addresses like https://cloud.example.com/sites/my_site/. The source of the website is stored in the users' files and the **Markdown** will be formatted by **Pico** to generate the pages.
 
 Because Pico is using the **Markdown** format, you should consider enabling the [Markdown Editor](https://apps.nextcloud.com/apps/files_markdown) app.
 
-### Note on first installation
+### Note on the first installation
 
-After enabling this app, Admin will needs to edit the configuration of the httpd. Some [examples of configurations for Apache](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration) are available in the Admin Settings page.
+After enabling this app, Admin will need to edit the configuration of the httpd. Some [examples of configurations for Apache](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration) are available in the Admin Settings page.
 
 
 ### Available Documentation
