@@ -3,7 +3,7 @@
 The complete URL of a website is https://cloud.example.com/apps/cms_pico/pico/keyword/.  
 In the Admin Settings page, you have access to some configurations for your Apache to makes the URL looks like: https://cloud.example.com/sites/keyword/
 
-![Apache configuration](https://github.com/nextcloud/cms_pico/raw/master/screenshots/apache.png)
+![Apache configuration](/nextcloud/cms_pico/raw/master/screenshots/apache.png)
 
 - Using **MOD_PROXY** allow the full browsing experience to stays on **/sites/keyword**. Viewer will keep seeing this URL in his browser while navigating on any page of the website: **/sites/keyword/?sub/page**
 
@@ -11,5 +11,8 @@ In the Admin Settings page, you have access to some configurations for your Apac
 
 ### Customizing
 
-![Customizing](https://github.com/nextcloud/cms_pico/raw/master/screenshots/custom.png)
+Before customizing your Pico CMS, please read this [page regarding the security of your cloud](/nextcloud/wiki/Security).
+
+
+![Customizing](/nextcloud/cms_pico/raw/master/screenshots/custom.png)
 
