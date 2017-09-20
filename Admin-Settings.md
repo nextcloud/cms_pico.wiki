@@ -13,6 +13,14 @@ In the Admin Settings page, you have access to some configurations for your Apac
 
 Before customizing your Pico CMS, please read this [page about security factors regarding hosting website on your cloud](/nextcloud/cms_pico/wiki/Security).
 
+The Admin of a cloud have the possibility to provide to his user plugins, templates and themes. The installation is done by uploading the files on the filesystem of the server:
+
+- For new templates, create a new folder in **your_nextcloud_root/apps/cms_pico/Pico/templates/**
+- For a new theme, create a new folder in **your_nextcloud_root/apps/cms_pico/Pico/themes/**
+- Plugins have to be uploaded into **your_nextcloud_root/apps/cms_pico/Pico/plugins/**
+
+Once uploaded in **cms_pico/Pico/plugins/**, plugins are available to all website.  
+However, a confirmation is needed when managing templates and themes:
 
 ![Customizing](/nextcloud/cms_pico/raw/master/screenshots/custom.png)
 
