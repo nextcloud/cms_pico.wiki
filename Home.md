@@ -6,6 +6,6 @@ Because Pico is using the **Markdown** format, you should consider enabling the 
 
 ### Available Documentation
 
-- [Create and manage your websites](/nextcloud/cms_pico/wiki/User-Settings)  
-- [Apache configuration](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration)
-- [Customizing Templates and Themes](/nextcloud/cms_pico/wiki/Admin-Settings#customizing)
+- [Create and manage your websites](/nextcloud/cms_pico/wiki/User-Settings) (As a user)
+- [Apache configuration](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration) (As an admin)
+- [Customizing Templates and Themes](/nextcloud/cms_pico/wiki/Admin-Settings#customizing) (As an admin)
