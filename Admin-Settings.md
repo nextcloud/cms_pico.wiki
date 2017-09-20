@@ -24,3 +24,4 @@ However, a confirmation is needed when managing templates and themes:
 
 ![Customizing](/nextcloud/cms_pico/raw/master/screenshots/custom.png)
 
+After uploading templates or theme into the right directory, the new folder should be seen in the listing.
