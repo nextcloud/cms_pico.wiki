@@ -4,3 +4,8 @@ The app **cms_pico** integrate [Pico](https://picocms.org/) in your Nextcloud. T
 
 Because Pico is using the **Markdown** format, you should consider enabling the [Markdown Editor](https://apps.nextcloud.com/apps/files_markdown) app.
 
+### Available Documentation
+
+- [Create and manage your websites](/nextcloud/cms_pico/wiki/User-Settings)  
+- [Apache configuration](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration)
+- [Customizing Templates and Themes](/nextcloud/cms_pico/wiki/Admin-Settings#customizing)
