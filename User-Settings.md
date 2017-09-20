@@ -19,4 +19,10 @@ Managing your websites will be done from the Personal Settings page. In the _Pic
 
 ![List Websites](https://github.com/nextcloud/cms_pico/raw/master/screenshots/list_websites.png)
 
+- **Name**: The name of the website.
+- **Address**: A link to the frontpage of the website.
+- **Local directory**: A link to the source of the website, in your files.
+- **Theme**: Select a theme for your website. On change, the website will be updated with the new theme instantly.
+- **Private**: Turn the website private. When private, a website can only be browsed if the viewer is authenticated on the cloud and you shared the source/files of the website to the viewer. The sharing only needs to be (at least) read-only and can be done to a single user or using groups/circles.
+- **Trash**: Delete the website. Your files will remains available on the cloud.
 
