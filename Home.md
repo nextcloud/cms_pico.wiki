@@ -6,7 +6,7 @@ Because Pico is using the **Markdown** format, you should consider enabling the 
 
 ### Note on the first installation
 
-After enabling this app, Admin will need to edit the configuration of the httpd. Some [examples of configurations for Apache](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration) are available in the Admin Settings page.
+After enabling this app, an administrator will need to edit the configuration of the Web server. Some [examples of configurations for Apache](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration) are available in the Admin Settings page.
 
 
 ### Available Documentation
