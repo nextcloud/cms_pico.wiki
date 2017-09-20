@@ -11,7 +11,7 @@ In the Admin Settings page, you have access to some configurations for your Apac
 
 ### Customizing
 
-Before customizing your Pico CMS, please read this [page regarding the security of your cloud](/nextcloud/wiki/Security).
+Before customizing your Pico CMS, please read this [page about security factors regarding hosting website on your cloud](/nextcloud/cms_pico/wiki/Security).
 
 
 ![Customizing](/nextcloud/cms_pico/raw/master/screenshots/custom.png)
