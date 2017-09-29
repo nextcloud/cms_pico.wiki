@@ -14,3 +14,4 @@ After enabling this app, an administrator will need to edit the configuration of
 - [Create and manage your websites](/nextcloud/cms_pico/wiki/User-Settings) (As a user)
 - [Apache configuration](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration) (As an admin)
 - [Customizing Templates and Themes](/nextcloud/cms_pico/wiki/Admin-Settings#customizing) (As an admin)
+- [Some tips about templates](/nextcloud/cms_pico/wiki/Tips) (As a user)
