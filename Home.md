@@ -1,17 +1,7 @@
-Welcome to the cms_pico wiki!
+**Welcome to the wiki of *Pico CMS for Nextcloud*!** :tada: 
 
-The app **cms_pico** integrates [Pico](https://picocms.org/) in your Nextcloud. Pico allows your users to create and manage their own websites, accessible via addresses like https://cloud.example.com/sites/my_site/. The source of the website is stored in the users' files and the **Markdown** will be formatted by **Pico** to generate the pages.
+You'll find all the info you need from within Pico CMS for Nextcloud, no separate docs needed.
 
-Because Pico is using the **Markdown** format, you should consider enabling the [Markdown Editor](https://apps.nextcloud.com/apps/files_markdown) app.
+If you want to get started using Pico, please refer to [Pico's user docs](http://picocms.org/docs/). You can find officially supported [plugins](http://picocms.org/plugins/) and [themes](http://picocms.org/themes/) on Pico's website. A greater choice of third-party plugins and themes can be found in [Pico's wiki](https://github.com/picocms/Pico/wiki) on the [plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins) or [themes](https://github.com/picocms/Pico/wiki/Pico-Themes) pages respectively. If you want to create your own plugin or theme, please refer to the [“Getting Help as a developer” section of Pico's docs](http://picocms.org/docs/#getting-help-as-a-developer).
 
-### Note on the first installation
-
-After enabling this app, an administrator will need to edit the configuration of the Web server. Some [examples of configurations for Apache](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration) are available in the Admin Settings page.
-
-
-### Available Documentation
-
-- [Create and manage your websites](/nextcloud/cms_pico/wiki/User-Settings) (As a user)
-- [Apache configuration](/nextcloud/cms_pico/wiki/Admin-Settings#apache-configuration) (As an admin)
-- [Customizing Templates and Themes](/nextcloud/cms_pico/wiki/Admin-Settings#customizing) (As an admin)
-- [Some tips about templates](/nextcloud/cms_pico/wiki/Tips) (As a user)
+If something went wrong or if you have any question, don't worry, we will help you. Just refer to the ["Getting help" section](https://github.com/nextcloud/cms_pico#configuration) of the app's [`README.md`](https://github.com/nextcloud/cms_pico/blob/master/README.md) for more info.
